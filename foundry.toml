@@ -1,0 +1,49 @@
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+
+[profile.default]
+optimizer = true
+optimizer_runs = 44_444_444
+fs_permissions = [{ access = "read-write", path = "./"}]
+verbosity = 3
+via_ir = true
+ffi = true
+
+[fuzz]
+runs = 32
+
+[fmt]
+line_length = 100
+tab_width = 2
+quote_style = 'single'
+number_underscore = 'thousands'
+sort_imports = true
+
+[rpc_endpoints]
+mainnet = "${ETH_NODE_URL}"
+bsc_mainnet = "${BSC_NODE_URL}"
+polygon_mainnet = "${POLYGON_NODE_URL}"
+avalanche_mainnet = "${AVAX_NODE_URL}"
+avalanche_fuji = "${AVAX_FUJI_NODE_URL}"
+fantom_mainnet = "${FTM_NODE_URL}"
+cronos_mainnet = "${CRONOS_NODE_URL}"
+aurora_mainnet = "${AURORA_NODE_URL}"
+arbitrum_mainnet = "${ARBITRUM_NODE_URL}"
+optimism_mainnet = "${OP_NODE_URL}"
+velas_mainnet = "${VELAS_NODE_URL}"
+oasis_mainnet = "${OASIS_NODE_URL}"
+bttc_mainnet = "${BTTC_NODE_URL}"
+ethereum_goerli = "${ETH_GOERLI_NODE_URL}"
+linea_mainnet = "${LINEA_NODE_URL}"
+polygon_zkevm_mainnet = "${POLYGON_ZKEVM_NODE_URL}"
+base_mainnet = "${BASE_NODE_URL}"
+scroll_mainnet = "${SCROLL_NODE_URL}"
+blast_mainnet = "${BLAST_NODE_URL}"
+mantle_mainnet = "${MANTLE_NODE_URL}"
+okx_mainnet = "${OKX_NODE_URL}"
+zksync_mainnet = "${ZKSYNC_NODE_URL}"
+sonic_mainnet = "${SONIC_NODE_URL}"
+bera_mainnet = "${BERA_NODE_URL}"
+ronin_mainnet = "${RONIN_NODE_URL}"
+ronin_testnet = "${RONIN_TESTNET_NODE_URL}"
+uni_mainnet = "${UNI_NODE_URL}"
+sepolia = "${SEPOLIA_NODE_URL}"
